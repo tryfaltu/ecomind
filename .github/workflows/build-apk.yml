@@ -26,6 +26,7 @@ jobs:
       - name: Install Capacitor & Generate Android Project
         run: |
           npm install
+          rm -rf android
           npx cap add android
           cp android-native/AndroidManifest.xml android/app/src/main/AndroidManifest.xml
           cp android-native/*.java android/app/src/main/java/com/echomind/secondbrain/
