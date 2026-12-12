@@ -1,0 +1,14 @@
+{
+  "appId": "com.echomind.secondbrain",
+  "appName": "EchoMind AI",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
